@@ -1,7 +1,7 @@
 {
   "version": 1,
   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770069150000",
-  "updated_at": "2026-11-29T20:00:00+09:00",
+  "updated_at": "2026-11-29T21:00:00+09:00",
   "notified": [
     "5d3160875b80217d4e6c5eccd635d06c47806150e5595c45487bfff54d0773ea",
     "5154fc6c2abe388d0d26d46ed6a9deb511ce9b1ae6e57e51c0db13e12127c9f5",
@@ -52,10 +52,12 @@
     "18adbcd2f0a717ada748ea8b86b4ad070362cc8cfd7716eae7d42d65b9beeb1d",
     "1e7e76135234a6fba8620fbe6972d3755fc666ecc92c5449e8dac24502a4b19c",
     "69d0e6fea97bb971b3670a1a2c525afa217dd2c7181004ad942b7bc123d9f4eb",
-    "36474f784083baf4d9cb5555175744936ffe357c735363eeb27e1027c4e0b7a1"
+    "36474f784083baf4d9cb5555175744936ffe357c735363eeb27e1027c4e0b7a1",
+    "1bbd45fb3c0c7248d62068737844dfad482e95d3021ee82cb4045ac1dae250ac"
   ],
   "shops": [
-    "西友荻"
+    "西友荻",
+    "歌舞伎町タワー"
   ],
   "targets_key": "96ea6e183bb7498e5d204dec7fce63cd99ec5ac417b5f918df08ad1285b573f2",
   "listing_available": true,
